@@ -13,9 +13,20 @@ const zip = require('gulp-zip')
 
 const DIST_RE = new RegExp('^dist/([^/]+)/(promotional|transactional)/([^/]+)/')
 
-exports.default = gulp.series(clean, build, images, compress)
+exports.default = gulp.series(clean, build, images, compress, copymeta)
 
 exports.dev = gulp.series(exports.default, server, watch)
+
+const metaJson = require('./src/meta')
+
+const meta = process.env.NODE_ENV === 'production'
+  ? {
+    static: '{{ static }}',
+    hostId: '{{ hostId }}',
+    hostContent: '{{ hostContent }}',
+    token: '{{ token }}'
+  }
+  : metaJson.env.develop
 
 function clean(done) {
   rimraf('dist', done)
@@ -30,7 +41,8 @@ function build() {
         dir: lang === 'ar' ? 'rtl' : 'ltr',
         align: lang === 'ar' ? 'right' : 'left',
         translation: JSON.parse(file.contents.toString()),
-        copyright: `© ${(new Date()).getFullYear()} Jibrel Limited`
+        copyright: `© ${(new Date()).getFullYear()} Jibrel Limited`,
+        ...meta,
       }
 
       gulp.src('src/templates/**/*.hbs')
@@ -92,6 +104,10 @@ function compress(cb) {
   )(cb)
 }
 
+function copymeta() {
+  return gulp.src('src/meta.json')
+    .pipe(gulp.dest('dist'))
+}
 
 function server(done) {
   browser.init({
