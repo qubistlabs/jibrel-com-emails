@@ -23,6 +23,7 @@ const meta = process.env.NODE_ENV === 'production'
   ? {
     static: '{{ static }}',
     hostId: '{{ hostId }}',
+    hostContent: '{{ hostContent }}',
     token: '{{ token }}'
   }
   : metaJson.env.develop

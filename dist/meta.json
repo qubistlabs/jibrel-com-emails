@@ -13,14 +13,17 @@
   },
   "env": {
     "develop": {
+      "hostContent": "http://jibrelcom.develop.jdev.network",
       "hostId": "http://id.jibrelcom.develop.jdev.network",
       "static": "http://jibrelcom.develop.jdev.network/email/transactional/v1"
     },
     "staging": {
+      "hostContent": "http://jibrelcom.develop.jdev.network",
       "hostId": "http://id.jibrelcom.develop.jdev.network",
       "static": "http://jibrelcom.develop.jdev.network/email/transactional/v1"
     },
     "production": {
+      "hostContent": "https://jibrel.com",
       "hostId": "https://id.jibrel.com",
       "static": "https://jibrel.com/email/transactional/v1"
     }
