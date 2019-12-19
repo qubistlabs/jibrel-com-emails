@@ -84,18 +84,18 @@
                     <div class="content-container" style="margin-left: auto; margin-right: auto; max-width: 552px; width: 100%;">
                         <table border="0" cellpadding="0" cellspacing="0" class="container" style="background-color: #fff; border-collapse: separate; max-width: 552px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;">
                             <tr>
-                                <td align="left" class="logo" style="padding-bottom: 36px; padding-top: 41px;"><img src="images/ic_logo_colored_32.png" alt width="111" height="32"></td>
+                                <td align="left" class="logo" style="padding-bottom: 36px; padding-top: 41px;"><img src="{{ static }}/ic_logo_email.png" alt width="111" height="32"></td>
                             </tr>
                             <tr>
                                 <td>
                                         <table class="container" border="0" cellpadding="0" cellspacing="0" style="background-color: #fff; border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;">
                                             <tr>
-                                                <td align="left" class="pic" style="padding-bottom: 34px;"><img src="images/pic_coins.png" alt width="100%"></td>
+                                                <td align="left" class="pic" style="padding-bottom: 34px;"><img src="{{ static }}/pic_mail_lock.png" alt width="100%"></td>
                                             </tr>
                                             <tr>
                                                 <td align="left" class="title-cell" style="padding-bottom: 34px;">
                                                     <h1 class="title" style="color: #003dc6; font-size: 32px; font-weight: bold; letter-spacing: 0.012em; line-height: 1.1875; margin: 0;">
-                                                        Dear {{name}}
+                                                        Dear {{ name }}
                                                     </h1>
                                                 </td>
                                             </tr>
@@ -108,7 +108,7 @@
                                             </tr>
                                             <tr>
                                                 <td align="left">
-                                                    <a class="big-button email-confirm__button" href="https://id.jibrel.com/reset?token=" style="background: #003dc6; border-color: #003dc6; border-radius: 32px; border-style: solid; border-width: 4px; box-sizing: border-box; color: #fff; display: block; font-size: 16px; font-weight: bold; letter-spacing: 0.05em; line-height: 19px; margin: 32px auto 40px; max-width: 360px; padding: 19px 12px 18px; text-align: center; text-decoration: none; text-transform: uppercase; width: 100%;">
+                                                    <a class="big-button email-confirm__button" href="https://id.jibrel.com/reset?token={{ token }}" style="background: #003dc6; border-color: #003dc6; border-radius: 32px; border-style: solid; border-width: 4px; box-sizing: border-box; color: #fff; display: block; font-size: 16px; font-weight: bold; letter-spacing: 0.05em; line-height: 19px; margin: 32px auto 40px; max-width: 360px; padding: 19px 12px 18px; text-align: center; text-decoration: none; text-transform: uppercase; width: 100%;">
                                                         Reset Password
                                                     </a>
                                                 </td>

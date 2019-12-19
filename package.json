@@ -5,7 +5,7 @@
   "main": "gulpfile.js",
   "scripts": {
     "dev": "gulp dev",
-    "build": "gulp"
+    "build": "NODE_ENV=production gulp"
   },
   "repository": {
     "type": "git",

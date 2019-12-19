@@ -1,0 +1,28 @@
+{
+  "subject": {
+    "en": {
+      "transactional": {
+        "email-confirm": "Verify Your Email Address",
+        "kyc-approved": "Verification Request Approved",
+        "kyc-rejected": "Verification Request Rejected",
+        "kyc-submitted": "Verification Request Submitted",
+        "password-reset": "Password Reset",
+        "phone-verified": "Phone Number Successfully Verified"
+      }
+    }
+  },
+  "env": {
+    "develop": {
+      "hostId": "http://id.jibrelcom.develop.jdev.network",
+      "static": "http://jibrelcom.develop.jdev.network/email/transactional/v1"
+    },
+    "staging": {
+      "hostId": "http://id.jibrelcom.develop.jdev.network",
+      "static": "http://jibrelcom.develop.jdev.network/email/transactional/v1"
+    },
+    "production": {
+      "hostId": "https://id.jibrel.com",
+      "static": "https://jibrel.com/email/transactional/v1"
+    }
+  }
+}
