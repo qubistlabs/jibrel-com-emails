@@ -6,6 +6,7 @@
         "kyc-approved": "Verification Request Approved",
         "kyc-rejected": "Verification Request Rejected",
         "kyc-submitted": "Verification Request Submitted",
+        "kyc-submitted-admin": "Verification Request Submitted",
         "password-reset": "Password Reset",
         "phone-verified": "Phone Number Successfully Verified"
       }
