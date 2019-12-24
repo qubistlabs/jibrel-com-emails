@@ -24,7 +24,8 @@ const meta = process.env.NODE_ENV === 'production'
     static: '{{ static }}',
     hostId: '{{ hostId }}',
     hostContent: '{{ hostContent }}',
-    token: '{{ token }}'
+    token: '{{ token }}',
+    year: '{{ year }}'
   }
   : metaJson.env.develop
 
@@ -41,7 +42,7 @@ function build() {
         dir: lang === 'ar' ? 'rtl' : 'ltr',
         align: lang === 'ar' ? 'right' : 'left',
         translation: JSON.parse(file.contents.toString()),
-        copyright: `© ${(new Date()).getFullYear()} Jibrel Limited`,
+        copyright: `© ${meta.year} Jibrel Limited`,
         ...meta,
       }
 
