@@ -4,24 +4,9 @@
             <td align="{{ align }}" class="pic"><img src="{{ static }}/pic_sand_clock.png" alt="" width="100%"></td>
         </tr>
         <tr>
-            <td align="{{ align }}" class="title-cell">
-                <h1 class="title">
-                    {{{i18n @global.translation 'email.transactional.addressUser'}}}
-                </h1>
-            </td>
-        </tr>
-        <tr>
             <td align="{{ align }}">
                 <div class="description">
-                    {{{i18n @global.translation 'email.transactional.kyc-submitted.content'}}}
-                </div>
-            </td>
-        </tr>
-        <tr>
-            <td align="{{ align }}" class="signature-cell">
-                <div class="signature">
-                    <p>{{{i18n @global.translation 'email.template.signature.content'}}}</p>
-                    <p><b>{{{i18n @global.translation 'email.template.signature.name'}}}</b></p>
+                    New verification request received.<br>\{{ adminURL }}.
                 </div>
             </td>
         </tr>
