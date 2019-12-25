@@ -18,7 +18,7 @@
   "email.template.unsubscribe": "You received this email because you subscribed for Jibrel updates on our site. If you are no longer interested, you can <a href=\"'{$unsubscribe}'\">unsubscribe<\/a> instantly.",
   "email.template.webversion": "View this email in your browser",
   "email.transactional.addressUser": "Dear {{ name }},",
-  "email.transactional.email-confirm.content": "Thank you for signing up for Jibrel!<br\/>In order to verify your email address and activate your account, please click the button below:",
+  "email.transactional.email-confirm.content": "<p>Thank you for signing up for Jibrel!<p\/><p>In order to verify your email address and activate your account, please click the button below:<p\/>",
   "email.transactional.email-confirm.button": "Verify Email",
   "email.transactional.email-confirm.alternative": "If the button above doesn't work, please paste the link below into your browser <a href=\"{{ hostId }}/verify/email/?token={{ token }}\">{{ hostId }}/verify/email/?token={{ token }}</a>",
   "email.transactional.phone-verified.content": "<p>Your phone number ending with {{ phoneLastDigits }} has been verified and assigned to your account {{ email }}.<\/p><p>If you have any questions, please get in touch with our <a href=\"mailto:support@jibrel.com\">Support team<\/a>.<\/p>",
