@@ -3,6 +3,7 @@
     "en": {
       "transactional": {
         "email-confirm": "Verify Your Email Address",
+        "invest-submitted": "Subscription Submitted",
         "kyc-approved": "Verification Request Approved",
         "kyc-rejected": "Verification Request Rejected",
         "kyc-submitted": "Verification Request Submitted",
