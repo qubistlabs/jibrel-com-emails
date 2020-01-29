@@ -27,7 +27,10 @@ const meta = process.env.NODE_ENV === 'production'
     token: '{{ token }}',
     year: '{{ year }}'
   }
-  : metaJson.env.develop
+  : {
+    year: (new Date()).getFullYear(),
+    ...metaJson.env.develop
+  }
 
 function clean(done) {
   rimraf('dist', done)
