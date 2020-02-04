@@ -24,6 +24,7 @@ const meta = process.env.NODE_ENV === 'production'
     static: '{{ static }}',
     hostId: '{{ hostId }}',
     hostContent: '{{ hostContent }}',
+    email: '{{ email }}',
     token: '{{ token }}',
     year: '{{ year }}'
   }
