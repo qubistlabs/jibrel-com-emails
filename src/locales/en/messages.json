@@ -32,5 +32,6 @@
   "email.transactional.kyc-rejected.content": "<p>We regret to inform you that we were unable to verify your account due to our internal compliance policies.<\/p><p>We apologize for the inconvenience.<\/p>",
   "email.transactional.password-reset.content": "You have initiated a request to reset your account password.<br \/>This link is valid for 2 hours only.",
   "email.transactional.password-reset.button": "Reset Password",
-  "email.transactional.password-reset.alternative": "If you have any questions, please get in touch with our <a href=\"mailto:support@jibrel.com\">Support team</a>."
+  "email.transactional.password-reset.alternative": "If you have any questions, please get in touch with our <a href=\"mailto:support@jibrel.com\">Support team</a>.",
+  "email.transactional.waitlist-submitted.content": "Thank you for registering your interest in investing in {{ startupName }}. You're now on the <b>priority</b> list. We will email you as soon as the opportunity is open for investments. Meanwhile, you can explore other investment opportunities <a href=\"{{ hostContent }}\">here</a>"
 }
