@@ -9,7 +9,8 @@
         "kyc-submitted": "Verification Request Submitted",
         "kyc-submitted-admin": "Verification Request Submitted",
         "password-reset": "Password Reset",
-        "phone-verified": "Phone Number Successfully Verified"
+        "phone-verified": "Phone Number Successfully Verified",
+        "waitlist-submitted": "You are on the Waitlist!"
       }
     }
   },
