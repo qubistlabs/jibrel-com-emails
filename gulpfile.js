@@ -10,6 +10,8 @@ const rename = require('gulp-rename')
 const glob = require('glob')
 const multiDest = require('gulp-multi-dest')
 const zip = require('gulp-zip')
+const fs = require('fs')
+const jsonTransform = require('gulp-json-transform')
 
 const DIST_RE = new RegExp('^dist/([^/]+)/(promotional|transactional)/([^/]+)/')
 
@@ -115,7 +117,50 @@ function compress(cb) {
 }
 
 function copymeta() {
+  const translations = glob
+    .sync('src/locales/*/messages.json')
+    .map(filepath => {
+      const lang = filepath.split('/')[2]
+      const translation = JSON.parse(
+        fs.readFileSync(
+          path.resolve(process.cwd(), filepath),
+          'utf8'
+        )
+      )
+
+      return [lang, translation]
+    })
+    .reduce((memo, value) => {
+      memo[value[0]] = value[1]
+      return memo
+    }, {})
+  const locales = Object.keys(translations)
+
   return gulp.src('src/meta.json')
+    .pipe(jsonTransform((data) => {
+      const types = Object.keys(data.subject)
+
+      const subject = locales.reduce((localeMemo, locale) => {
+        localeMemo[locale] = types.reduce((typeMemo, type) => {
+          const idxs = Object.keys(data.subject[type])
+
+          typeMemo[type] = idxs.reduce((translationMemo, idx) => {
+            const key = data.subject[type][idx]
+            translationMemo[idx] = translations[locale][key] || translations.en[key]
+            return translationMemo
+          }, {})
+
+          return typeMemo
+        }, {})
+
+        return localeMemo
+      }, {})
+
+      return {
+        ...data,
+        subject,
+      }
+    }, 2))
     .pipe(gulp.dest('dist'))
 }
 

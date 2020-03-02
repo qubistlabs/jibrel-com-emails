@@ -1,17 +1,15 @@
 {
   "subject": {
-    "en": {
-      "transactional": {
-        "email-confirm": "Verify Your Email Address",
-        "invest-submitted": "Subscription Submitted",
-        "kyc-approved": "Verification Request Approved",
-        "kyc-rejected": "Verification Request Rejected",
-        "kyc-submitted": "Verification Request Submitted",
-        "kyc-submitted-admin": "Verification Request Submitted",
-        "password-reset": "Password Reset",
-        "phone-verified": "Phone Number Successfully Verified",
-        "waitlist-submitted": "You are on the Waitlist!"
-      }
+    "transactional": {
+      "email-confirm": "email.transactional.email-confirm.meta.title",
+      "invest-submitted": "email.transactional.invest-submitted.meta.title",
+      "kyc-approved": "email.transactional.kyc-approved.meta.title",
+      "kyc-rejected": "email.transactional.kyc-rejected.meta.title",
+      "kyc-submitted": "email.transactional.kyc-submitted.meta.title",
+      "kyc-submitted-admin": "email.transactional.kyc-submitted.meta.title",
+      "password-reset": "email.transactional.password-reset.meta.title",
+      "phone-verified": "email.transactional.phone-verified.meta.title",
+      "waitlist-submitted": "email.transactional.waitlist-submitted.meta.title"
     }
   },
   "env": {

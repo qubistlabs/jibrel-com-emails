@@ -1,5 +1,18 @@
 {
   "subject": {
+    "ar": {
+      "transactional": {
+        "email-confirm": "Verify Your Email Address",
+        "invest-submitted": "Subscription Submitted",
+        "kyc-approved": "Verification Request Approved",
+        "kyc-rejected": "Verification Request Rejected",
+        "kyc-submitted": "Verification Request Submitted",
+        "kyc-submitted-admin": "Verification Request Submitted",
+        "password-reset": "Password Reset",
+        "phone-verified": "Phone Number Successfully Verified",
+        "waitlist-submitted": "You are on the Waitlist!"
+      }
+    },
     "en": {
       "transactional": {
         "email-confirm": "Verify Your Email Address",
