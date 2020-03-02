@@ -21,6 +21,7 @@
     "gulp-hb": "~8.0.0",
     "gulp-imagemin": "~6.2.0",
     "gulp-inline-css": "~3.4.0",
+    "gulp-json-transform": "~0.4.7",
     "gulp-multi-dest": "~1.3.7",
     "gulp-rename": "~1.4.0",
     "gulp-zip": "~5.0.0",
