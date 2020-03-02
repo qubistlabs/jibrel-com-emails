@@ -78,8 +78,13 @@ function images() {
     .map(filepath => {
       const [, lang, type, templateName] = filepath.match(DIST_RE)
 
+      if (type === 'transactional') {
+        return null
+      }
+
       return `dist/${lang}/${type}/${templateName}/images`
     })
+    .filter(Boolean)
 
   return gulp.src('src/images/*')
     .pipe(imagemin())
