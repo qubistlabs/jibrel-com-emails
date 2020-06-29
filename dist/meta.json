@@ -26,9 +26,9 @@
       "static": "http://jibrelcom.stage.jibreldev.com/email/transactional/v1"
     },
     "production": {
-      "hostContent": "https://tribal.jibrel.network",
-      "hostId": "https://id.tribal.jibrel.network",
-      "static": "https://tribal.jibrel.network/email/transactional/v1"
+      "hostContent": "https://smartcrowd.jibrel.network",
+      "hostId": "https://id.smartcrowd.jibrel.network",
+      "static": "https://smartcrowd.jibrel.network/email/transactional/v1"
     }
   }
 }
