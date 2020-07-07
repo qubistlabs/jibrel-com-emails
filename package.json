@@ -1,7 +1,7 @@
 {
   "name": "@jibrelcom/emails",
   "version": "0.1.0",
-  "description": "Jibrel.com Emails",
+  "description": "Jibrel.network Emails",
   "main": "gulpfile.js",
   "scripts": {
     "dev": "gulp dev",
