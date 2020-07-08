@@ -26,9 +26,9 @@
       "static": "http://jibrelcom.stage.jibreldev.com/email/transactional/v1"
     },
     "production": {
-      "hostContent": "https://jibrel.com",
-      "hostId": "https://id.jibrel.com",
-      "static": "https://jibrel.com/email/transactional/v1"
+      "hostContent": "https://tokenize.jibrel.network",
+      "hostId": "https://id.tokenize.jibrel.network",
+      "static": "https://tokenize.jibrel.network/email/transactional/v1"
     }
   }
 }
